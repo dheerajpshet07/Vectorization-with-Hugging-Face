@@ -1,0 +1,5 @@
+sentence-transformers
+torch
+PyPDF2
+fastapi
+uvicorn
